@@ -169,7 +169,50 @@
     }
     footer a { color: var(--text-muted); text-decoration: none; margin-left: 16px; }
     footer a:hover { color: var(--accent-emerald); }
+      .sya-cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 32px; justify-content: center; }
+    .sya-cta-primary { display: inline-flex; align-items: center; min-height: 44px; padding: 11px 20px; border-radius: 12px; background: #10b981; color: #070b14; text-decoration: none; font-weight: 700; font-size: 14px; transition: transform 160ms ease-out; }
+    .sya-cta-primary:active { transform: scale(0.97); }
+    .sya-cta-secondary { display: inline-flex; align-items: center; min-height: 44px; padding: 11px 18px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.05); color: inherit; text-decoration: none; font-weight: 600; font-size: 14px; transition: transform 160ms ease-out; }
+    .sya-cta-secondary:active { transform: scale(0.97); }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "VaultGenie",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "macOS 14+, iOS 17+",
+  "url": "https://raresmihailcristea-cmyk.github.io/vaultgenie/",
+  "downloadUrl": "https://apps.apple.com/app/id6821668172",
+  "sameAs": [
+    "https://apps.apple.com/app/id6821668172"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Rares-Mihail Cristea"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "VaultGenie Monthly",
+      "price": "7.99",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "name": "VaultGenie Annual",
+      "price": "59.99",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "name": "VaultGenie Lifetime Pass",
+      "price": "149.99",
+      "priceCurrency": "USD"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header>
@@ -189,6 +232,11 @@
       <div class="pill">🔒 Military-Grade Zero-Knowledge • iOS 17 & macOS Native</div>
       <h1>Next-Gen Password Vault & <span>AI Financial Intelligence</span></h1>
       <p class="lead">VaultGenie unifies hardware-backed credential security with smart financial auditing. Bitwarden-compatible encryption, FIDO2 passkeys, TOTP authenticator, Open Banking sync, and AI subscription tracking.</p>
+    <!-- SYA_APPSTORE_CTA -->
+    <div class="sya-cta-row">
+      <a class="sya-cta-primary" href="https://apps.apple.com/app/id6821668172?ct=site-hero&amp;mt=8">Download on the App Store →</a>
+      <a class="sya-cta-secondary" href="compare.html">Compare Alternatives (2026)</a>
+    </div>
     </section>
 
     <section class="grid">
